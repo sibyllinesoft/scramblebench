@@ -85,7 +85,7 @@ docs = [
 ]
 nlp = [
     "nltk>=3.8.0",
-    "spacy>=3.5.0",
+    "spacy>=3.8.14",
 ]
 
 [project.urls]
